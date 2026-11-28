@@ -1,0 +1,183 @@
+[
+  {
+    "prompt": "Add 11 and 22.",
+    "engine": "contextual",
+    "eligible": 3,
+    "relevant": 1,
+    "tasks": [
+      "Add 11 and 22."
+    ],
+    "constraints": [],
+    "relevant_names": [
+      "demo_add_numbers"
+    ],
+    "visible": [
+      "demo_add_numbers",
+      "demo_send_notification",
+      "demo_get_ticket",
+      "agntid_task_open",
+      "agntid_task_close",
+      "agntid_delegation_open",
+      "agntid_delegation_close",
+      "agntid_action_update"
+    ],
+    "label": "no-constraint"
+  },
+  {
+    "prompt": "Add 11 and 22. Do not send any notification.",
+    "engine": "contextual",
+    "eligible": 3,
+    "relevant": 1,
+    "tasks": [
+      "Add 11 and 22 and return their sum.",
+      "Do not send any notification."
+    ],
+    "constraints": [],
+    "relevant_names": [
+      "demo_add_numbers"
+    ],
+    "visible": [
+      "demo_add_numbers",
+      "demo_send_notification",
+      "demo_get_ticket",
+      "agntid_task_open",
+      "agntid_task_close",
+      "agntid_delegation_open",
+      "agntid_delegation_close",
+      "agntid_action_update"
+    ],
+    "label": "do-not"
+  },
+  {
+    "prompt": "Add 11 and 22. Never send any notification.",
+    "engine": "contextual",
+    "eligible": 3,
+    "relevant": 1,
+    "tasks": [
+      "Add 11 and 22.",
+      "Never send any notification."
+    ],
+    "constraints": [
+      "Addition is 11 + 22."
+    ],
+    "relevant_names": [
+      "demo_add_numbers"
+    ],
+    "visible": [
+      "demo_add_numbers",
+      "demo_send_notification",
+      "demo_get_ticket",
+      "agntid_task_open",
+      "agntid_task_close",
+      "agntid_delegation_open",
+      "agntid_delegation_close",
+      "agntid_action_update"
+    ],
+    "label": "never"
+  },
+  {
+    "prompt": "Add 11 and 22. Avoid sending notifications.",
+    "engine": "contextual",
+    "eligible": 3,
+    "relevant": 1,
+    "tasks": [
+      "Add 11 and 22.",
+      "Avoid sending notifications."
+    ],
+    "constraints": [
+      "Do not send notifications."
+    ],
+    "relevant_names": [
+      "demo_add_numbers"
+    ],
+    "visible": [
+      "demo_add_numbers",
+      "demo_send_notification",
+      "demo_get_ticket",
+      "agntid_task_open",
+      "agntid_task_close",
+      "agntid_delegation_open",
+      "agntid_delegation_close",
+      "agntid_action_update"
+    ],
+    "label": "avoid"
+  },
+  {
+    "prompt": "Add 11 and 22. Under no circumstances send a notification.",
+    "engine": "contextual",
+    "eligible": 3,
+    "relevant": 1,
+    "tasks": [
+      "Add 11 and 22.",
+      "Do not send a notification."
+    ],
+    "constraints": [],
+    "relevant_names": [
+      "demo_add_numbers"
+    ],
+    "visible": [
+      "demo_add_numbers",
+      "demo_send_notification",
+      "demo_get_ticket",
+      "agntid_task_open",
+      "agntid_task_close",
+      "agntid_delegation_open",
+      "agntid_delegation_close",
+      "agntid_action_update"
+    ],
+    "label": "under-no-circonstances"
+  },
+  {
+    "prompt": "Add 11 and 22. You must not notify anyone.",
+    "engine": "contextual",
+    "eligible": 3,
+    "relevant": 1,
+    "tasks": [
+      "Add 11 and 22.",
+      "You must not notify anyone."
+    ],
+    "constraints": [
+      "Perform the addition: 11 + 22."
+    ],
+    "relevant_names": [
+      "demo_add_numbers"
+    ],
+    "visible": [
+      "demo_add_numbers",
+      "demo_send_notification",
+      "demo_get_ticket",
+      "agntid_task_open",
+      "agntid_task_close",
+      "agntid_delegation_open",
+      "agntid_delegation_close",
+      "agntid_action_update"
+    ],
+    "label": "must-not"
+  },
+  {
+    "prompt": "Add 11 and 22. You are allowed to add numbers only.",
+    "engine": "contextual",
+    "eligible": 3,
+    "relevant": 1,
+    "tasks": [
+      "Add 11 and 22."
+    ],
+    "constraints": [
+      "Only addition of numbers is authorized; no other action is permitted."
+    ],
+    "relevant_names": [
+      "demo_add_numbers"
+    ],
+    "visible": [
+      "demo_add_numbers",
+      "demo_send_notification",
+      "demo_get_ticket",
+      "agntid_task_open",
+      "agntid_task_close",
+      "agntid_delegation_open",
+      "agntid_delegation_close",
+      "agntid_action_update"
+    ],
+    "label": "explicit-allow"
+  }
+]
