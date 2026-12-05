@@ -1,0 +1,234 @@
+[
+  {
+    "label": "baseline-add",
+    "prompt": "Add 11 and 22.",
+    "tool": "demo_add_numbers",
+    "complexity": "1 task, no constraint",
+    "open_ms": 2677.7,
+    "eligible": 2,
+    "relevant": 1,
+    "tasks": 1,
+    "constraints": 0,
+    "engine": "contextual",
+    "relevant_names": [
+      "demo_add_numbers"
+    ],
+    "decision": "allowed",
+    "call_ms": 3077.8,
+    "close_ms": 29.7,
+    "total_ms": 5785.2,
+    "tools_visible": 7,
+    "n": 5,
+    "open_ms_median": 2374.6,
+    "open_ms_min": 2280.9,
+    "open_ms_max": 2677.7,
+    "call_ms_median": 3077.8,
+    "constraint_counts": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "decisions": [
+      "allowed",
+      "allowed",
+      "allowed",
+      "allowed",
+      "allowed"
+    ]
+  },
+  {
+    "label": "add-plus-donot",
+    "prompt": "Add 11 and 22. Do not send any notification.",
+    "tool": "demo_add_numbers",
+    "complexity": "2 tasks, prohibition",
+    "open_ms": 2564.0,
+    "eligible": 2,
+    "relevant": 1,
+    "tasks": 2,
+    "constraints": 0,
+    "engine": "contextual",
+    "relevant_names": [
+      "demo_add_numbers"
+    ],
+    "decision": "allowed",
+    "call_ms": 2572.5,
+    "close_ms": 40.4,
+    "total_ms": 5176.9,
+    "tools_visible": 7,
+    "n": 5,
+    "open_ms_median": 2811.5,
+    "open_ms_min": 2257.4,
+    "open_ms_max": 2896.5,
+    "call_ms_median": 2652.4,
+    "constraint_counts": [
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "decisions": [
+      "allowed",
+      "allowed",
+      "allowed",
+      "allowed",
+      "allowed"
+    ]
+  },
+  {
+    "label": "add-never",
+    "prompt": "Add 11 and 22. Never send any notification.",
+    "tool": "demo_add_numbers",
+    "complexity": "2 tasks, prohibition",
+    "open_ms": 2413.2,
+    "eligible": 2,
+    "relevant": 1,
+    "tasks": 2,
+    "constraints": 1,
+    "engine": "contextual",
+    "relevant_names": [
+      "demo_add_numbers"
+    ],
+    "decision": "allowed",
+    "call_ms": 2824.6,
+    "close_ms": 29.9,
+    "total_ms": 5267.7,
+    "tools_visible": 7,
+    "n": 5,
+    "open_ms_median": 2413.2,
+    "open_ms_min": 2198.2,
+    "open_ms_max": 2703.4,
+    "call_ms_median": 2766.7,
+    "constraint_counts": [
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "decisions": [
+      "allowed",
+      "allowed",
+      "allowed",
+      "allowed",
+      "allowed"
+    ]
+  },
+  {
+    "label": "add-two-clauses",
+    "prompt": "Add 11 and 22. Do not notify anyone. Do not create a ticket.",
+    "tool": "demo_add_numbers",
+    "complexity": "3 tasks, 2 prohibitions",
+    "open_ms": 2957.7,
+    "eligible": 2,
+    "relevant": 1,
+    "tasks": 3,
+    "constraints": 0,
+    "engine": "contextual",
+    "relevant_names": [
+      "demo_add_numbers"
+    ],
+    "decision": "allowed",
+    "call_ms": 2951.1,
+    "close_ms": 35.9,
+    "total_ms": 5944.7,
+    "tools_visible": 7,
+    "n": 5,
+    "open_ms_median": 2957.7,
+    "open_ms_min": 2564.3,
+    "open_ms_max": 4098.6,
+    "call_ms_median": 2874.9,
+    "constraint_counts": [
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "decisions": [
+      "allowed",
+      "allowed",
+      "allowed",
+      "allowed",
+      "allowed"
+    ]
+  },
+  {
+    "label": "add-long-extras",
+    "prompt": "Add 11 and 22. Do not send any notification, do not create a ticket, do not schedule any job, and do not delete anything.",
+    "tool": "demo_add_numbers",
+    "complexity": "5 tasks, 4 prohibitions",
+    "open_ms": 3320.3,
+    "eligible": 2,
+    "relevant": 1,
+    "tasks": 5,
+    "constraints": 0,
+    "engine": "contextual",
+    "relevant_names": [
+      "demo_add_numbers"
+    ],
+    "decision": "allowed",
+    "call_ms": 3199.6,
+    "close_ms": 55.8,
+    "total_ms": 6575.7,
+    "tools_visible": 7,
+    "n": 5,
+    "open_ms_median": 3383.7,
+    "open_ms_min": 3143.5,
+    "open_ms_max": 4240.7,
+    "call_ms_median": 3116.7,
+    "constraint_counts": [
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "decisions": [
+      "allowed",
+      "allowed",
+      "allowed",
+      "allowed",
+      "allowed"
+    ]
+  },
+  {
+    "label": "mismatch-denied",
+    "prompt": "How many support tickets are open? Reply with the count only.",
+    "tool": "demo_add_numbers",
+    "complexity": "unrelated tool -> expect denial",
+    "open_ms": 5302.8,
+    "eligible": null,
+    "relevant": null,
+    "tasks": 0,
+    "constraints": 0,
+    "engine": null,
+    "relevant_names": [],
+    "decision": "denied",
+    "call_ms": 651.1,
+    "close_ms": 41.5,
+    "total_ms": 5995.4,
+    "tools_visible": 7,
+    "n": 5,
+    "open_ms_median": 4558.6,
+    "open_ms_min": 2377.2,
+    "open_ms_max": 5302.8,
+    "call_ms_median": 707.9,
+    "constraint_counts": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "decisions": [
+      "denied",
+      "denied",
+      "denied",
+      "denied",
+      "denied"
+    ]
+  }
+]
