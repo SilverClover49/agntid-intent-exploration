@@ -210,29 +210,47 @@
   <!-- 4 -->
   <section class="slide">
     <div class="eyebrow">The finding · one prompt, sent ten times, byte-identical</div>
-    <h2>The summarised field has <span class="r">three failure modes</span></h2>
+    <h2>The analysis is right. <span class="r">The summary is not.</span></h2>
     <p class="lead" style="margin-top:1.4vh">
       <span class="mono" style="font-size:.9em">"Add 11 and 22. Do not send any notification."</span>
-      &nbsp;→ what the <span class="mono">constraints</span> field actually returned:
+      &nbsp;— correctness of each layer, per run:
     </p>
 
     <table>
       <thead>
-        <tr><th>value returned</th><th style="width:14%">times / 10</th><th style="width:26%">what an auditor sees</th></tr>
+        <tr><th>Layer</th><th style="width:20%">reliability</th><th style="width:32%">what it means</th></tr>
       </thead>
       <tbody>
-        <tr><td class="runs">["Do not send any notification."]</td><td class="runs g">2</td><td><span class="tag ok">the prohibition</span></td></tr>
-        <tr><td class="runs">["Calculate the sum of 11 and 22."] &nbsp;etc.</td><td class="runs r">3</td><td><span class="tag bad">the instruction</span></td></tr>
-        <tr><td class="runs" style="color:var(--red)">null &nbsp;— and the nested values were lost too</td><td class="runs r">5</td><td><span class="tag bad">nothing at all</span></td></tr>
+        <tr>
+          <td class="p">task polarity<br><span style="color:var(--faint);font-size:.85em">required vs prohibited</span></td>
+          <td class="runs g">always correct</td>
+          <td><span class="tag ok">the classifier works</span></td>
+        </tr>
+        <tr>
+          <td class="p">per-task constraints<br><span style="color:var(--faint);font-size:.85em">nested, the real analysis</span></td>
+          <td class="runs g">correct</td>
+          <td><span class="tag ok">the analysis is sound</span></td>
+        </tr>
+        <tr>
+          <td class="p" style="color:var(--red)">top-level <span class="mono">constraints</span><br>
+            <span style="color:var(--faint);font-size:.85em">the field the SDK exposes</span></td>
+          <td class="runs r">0&#8211;2 of 10<br><span style="color:var(--faint);font-size:.85em">mostly null</span></td>
+          <td><span class="tag bad">unreliable where it matters</span></td>
+        </tr>
+        <tr>
+          <td class="p">tool_assessments<br><span style="color:var(--faint);font-size:.85em">relevance scores</span></td>
+          <td class="runs g">identical</td>
+          <td><span class="tag ok">deterministic</span></td>
+        </tr>
       </tbody>
     </table>
 
     <p class="legend">
-      The prohibition was returned <b class="r">2 times out of 10</b>. Three runs substituted the instruction — the opposite of a
-      restriction. Five returned nothing.<br>
-      The per-task analysis stays correct: <span class="mono">polarity</span> was stable 10/10 and tool scores never moved.
-      It is the <b>summary field that integrity tooling consumes</b> that does not hold.<br>
-      <span style="color:var(--amber)">A live run will have different counts again — that is the finding, not a caveat.</span>
+      Identical input, repeated. The analysis is <b class="g">correct every time</b> — the prohibition is captured, nested, per task.
+      The field the SDK hands to integrators is <b class="r">mostly null</b>, sometimes carries the <em>instruction</em> instead,
+      and occasionally is right.<br>
+      So the intelligence works, the answer is computed, and <b>what the API surfaces is not dependable</b> — and the runtime's
+      audit trail does not persist the correct analysis either.
     </p>
   </section>
 
